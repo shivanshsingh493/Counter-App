@@ -8,7 +8,7 @@ A simple Counter App built using HTML, CSS, and JavaScript.
 
 ## Screenshot
 
-![Counter App Screenshot](screenshot.png)
+![Counter App Screenshot](images/screenshot.png)
 
 ## Features
 
